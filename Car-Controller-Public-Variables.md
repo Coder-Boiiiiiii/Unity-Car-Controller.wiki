@@ -39,6 +39,18 @@ Boost_Motor_Torque - The Motor torque when boost is enabled.
 
 Motor_Torque_Normal - The Original motor torque (Set it to the number of the motor torque)
 
+## Audio Settings
+
+Engine_Sound - Set this to the audio source with the engine track.
+
+Max_Engine_Audio_Pitch - Set this to the maximum pitch of the audio source
+
+Min_Engine_Audio_Pitch - Set this to the minimum pitch of the audio source
+
+Min_Volume - Set this to the minimum volume of the audio source.
+
+Max_Volume - Set this to the maximum volume of the audio source.
+
 ## Other Settings
 
 Center_of_Mass - The center of mass so the car doesn't flip or topple when it turns too hard (Set it to the mid-lower part of the car).
