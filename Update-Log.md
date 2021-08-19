@@ -13,3 +13,6 @@ It is used for adding skidmarks to the track when the car is braking.
 I added an Audio Setting Tab which uses only 1 track for now which is the engine.
 
 You can set the minimum and maximum pitch and volume as well.
+
+## Update 4 - Updated on August 19 2021 
+I added Wheel Transforms rotation which basically rotates the wheels and then turns them with wheel collider.
