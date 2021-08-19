@@ -19,6 +19,16 @@ Bl - Back Left Wheel Transform of car.
 
 Br - Back Right Wheel Transform of car.
 
+## Wheel Transforms Rotations
+
+FL_Rotation - Rotation of the Front Left wheel transform (if it is rotated, then set the vector 3 to the rotation value, if not then leave it as is)
+
+FR_Rotation - Rotation of the Front Right wheel transform (if it is rotated, then set the vector 3 to the rotation value, if not then leave it as is)
+
+BL_Rotation - Rotation of the Back (or Rear) Left wheel transform (if it is rotated, then set the vector 3 to the rotation value, if not then leave it as is)
+
+BR_Rotation - Rotation of the Back (or Rear) Right wheel transform (if it is rotated, then set the vector 3 to the rotation value, if not then leave it as is)
+
 ## Car Settings
 
 Motor_Torque - Torque of the engine (300 is recommended value)
