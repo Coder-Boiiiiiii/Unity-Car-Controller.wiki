@@ -1,9 +1,8 @@
+Tire_Marks - This is a list in which you can put the game objects with trail renderers for the skidmarks.
 
-There is only 1 public variable in the script as of now, it is used to create the skidmarks using trail renderer.
+Enable_Particle_System - Set this to true if you want to enable the tire smoke.
 
-The Trail Renderers are empty gameobjects that have a trail renderer component attached to them.
-
-The should be placed at the bottom of the tires.
+Skid_Particles - Set this to the game objects with the tire smoke particle systems (do this if Enable_Particle_System is enabled).
 
 ## Code References
 
