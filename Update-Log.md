@@ -21,3 +21,7 @@ I added Wheel Transforms rotation which basically rotates the wheels and then tu
 I added drift settings, which can be set manually or automatically.
 
 I also added Particle System(s) Setting which can be enabled or disabled.
+
+## Update 6 - Updated on August 21 2021
+I added light settings, which can be enabled and disabled.
+You can now add brake lights, reverse lights, and headlights to your car!
