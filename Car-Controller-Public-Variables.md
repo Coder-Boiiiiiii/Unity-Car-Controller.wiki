@@ -69,6 +69,20 @@ Forward_Extremium_Value_When_Drifting - Set this to the forwards extremum value 
 
 Sideways_Extremium_Value_When_Drifting - Set this to the sideways extremum value when drifting (if Set_Drift_Settings_Automatically is false)
 
+## Light Setting(s)
+
+Enable_Headlights - Enable if you want headlights, disable if not.
+
+Enable_Brakelights - Enable if you want brake lights, disable if not. 
+
+Enable_Reverselights - Enable if you want reverse lights, disable if not.
+
+HeadLights - attach the headlight game objects to this.
+
+BrakeLights - attach the brake light game objects to this. 
+
+ReverseLights - attach the reverse light game objects to this.
+
 ## Particle System(s) Settings
 
 Use_Particle_Systems - Set this to true if you want to use the particle systems.
