@@ -16,3 +16,8 @@ You can set the minimum and maximum pitch and volume as well.
 
 ## Update 4 - Updated on August 19 2021 
 I added Wheel Transforms rotation which basically rotates the wheels and then turns them with wheel collider.
+
+## Update 5 - Updated on August 20 2021
+I added drift settings, which can be set manually or automatically.
+
+I also added Particle System(s) Setting which can be enabled or disabled.
