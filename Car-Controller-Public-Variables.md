@@ -61,6 +61,20 @@ Min_Volume - Set this to the minimum volume of the audio source.
 
 Max_Volume - Set this to the maximum volume of the audio source.
 
+## Drift Settings
+
+Set_Drift_Settings_Automatically - set this to true if you want the drift setting to be set automatically, set to false if not.
+
+Forward_Extremium_Value_When_Drifting - Set this to the forwards extremum value when drifting (if Set_Drift_Settings_Automatically is false)
+
+Sideways_Extremium_Value_When_Drifting - Set this to the sideways extremum value when drifting (if Set_Drift_Settings_Automatically is false)
+
+## Particle System(s) Settings
+
+Use_Particle_Systems - Set this to true if you want to use the particle systems.
+
+Car_Smoke_From_Silencer - set the amount to the number of silencers the car has, the particle systems will be the output smoke.
+
 ## Other Settings
 
 Center_of_Mass - The center of mass so the car doesn't flip or topple when it turns too hard (Set it to the mid-lower part of the car).
