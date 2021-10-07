@@ -25,3 +25,8 @@ I also added Particle System(s) Setting which can be enabled or disabled.
 ## Update 6 - Updated on August 21 2021
 I added light settings, which can be enabled and disabled.
 You can now add brake lights, reverse lights, and headlights to your car!
+
+## Update 7 - Updated on October 7 2021
+I know I haven't updated this for some time now but I just did some fixing and improvements:
+1. The car controller didn't turn the light on.
+2. Drift is triggered when you actually drift not when you pres the brake.
