@@ -31,17 +31,19 @@ BR_Rotation - Rotation of the Back (or Rear) Right wheel transform (if it is rot
 
 ## Car Settings
 
-Motor_Torque - Torque of the engine (300 is recommended value)
+Motor_Torque - Torque of the engine (700 or 900 is recommended value)
 
-Max_Steer_Angle - Maximum Steer Angle for the car (A value between 20 and 30 is recommended)
+Max_Steer_Angle - Maximum Steer Angle for the car (A value between 25 and 35 is recommended)
 
-BrakeForce - Counterforce that the brake should apply (Something like 150 to 300 would be recommended)
+BrakeForce - Counterforce that the brake should apply (Something like 500 to 1000 would be recommended)
+
+Gears_Speed - This is a list of the speeds for each gear (the first gear should have a speed of 0, or else it will act weird)
 
 handBrakeFrictionMultiplier - Hand brake friction multiplier, the more it is, the harder it would be to drift ig (Not sure about this as I used a youtube video to do it, check the links in the References to see the video)
 
 handBrakeFriction - Hand Brake Friction (Not sure about this as I used a youtube video to do it, check the links in the References to see the video)
 
-tempo - Basically Drift Angle (Not sure about this as I used a youtube video to do it, check the links in the References to see the video)
+tempo - Don't do anything to this value, if you do, it won't change anything (leave it as 0).
 
 ## Boost Settings
 
@@ -71,6 +73,7 @@ Sideways_Extremium_Value_When_Drifting - Set this to the sideways extremum value
 
 ## Light Setting(s)
 
+### Light Settings (Lights)
 Enable_Headlights - Enable if you want headlights, disable if not.
 
 Enable_Brakelights - Enable if you want brake lights, disable if not. 
@@ -83,17 +86,53 @@ BrakeLights - attach the brake light game objects to this.
 
 ReverseLights - attach the reverse light game objects to this.
 
+### Light Settings (With Mesh Renderers)
+
+Enable_Headlights_MeshRenderers - Enable if you want headlights, disable if not.
+
+Enable_Brakelights_MeshRenderers - Enable if you want brake lights, disable if not. 
+
+Enable_Reverselights_MeshRenderers- Enable if you want reverse lights, disable if not.
+
+HeadLights_MeshRenderers - attach the headlight game objects to this.
+
+BrakeLights_MeshRenderers - attach the brake light game objects to this. 
+
+ReverseLights_MeshRenderers - attach the reverse light game objects to this.
+
 ## Particle System(s) Settings
 
 Use_Particle_Systems - Set this to true if you want to use the particle systems.
 
 Car_Smoke_From_Silencer - set the amount to the number of silencers the car has, the particle systems will be the output smoke.
 
+## UI Settings
+
+Use_TMP - Tick this if you would like to use TMP_Pro.
+
+Use_Default_UI - Tick this if you would like to use the default UI system.
+
+Show_Speed_In_KPH - Tick this if you want the speed counter to output the speed in KPH (Kilometers per Hour), if it is false then it will show speed in MPH (Miles per Hour).
+
+Speed_Text_UI - Attach the Speed counter to this (if you are using the Default UI)
+
+Speed_Text_TMPPro - Attach the Speed counter to this (if you are using the TMP Pro)
+
+Gear_Text - Attach the Gear counter to this (if you are using the Default UI)
+
+Gear_TMPro - Attach the Gear counter to this (if you are using the TMP Pro)
+
 ## Other Settings
 
 Center_of_Mass - The center of mass so the car doesn't flip or topple when it turns too hard (Set it to the mid-lower part of the car).
 
 frictionMultiplier - The friction multiplier (Not sure about this as I used a youtube video to do it, check the links in the References to see the video)
+
+Car_Rigidbody - Set this to the car's rigid body.
+
+## Debug
+
+You do not need to do anything with these values as they are read-only.
 
 ## References
 
