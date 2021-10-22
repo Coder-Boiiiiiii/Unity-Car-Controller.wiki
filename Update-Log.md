@@ -15,7 +15,7 @@ I added an Audio Setting Tab which uses only 1 track for now which is the engine
 You can set the minimum and maximum pitch and volume as well.
 
 ## Update 4 - Updated on August 19 2021 
-I added Wheel Transforms rotation which basically rotates the wheels and then turns them with wheel collider.
+I added Wheel Transforms rotation which basically rotates the wheels and then turns them with the wheel colliders.
 
 ## Update 5 - Updated on August 20 2021
 I added drift settings, which can be set manually or automatically.
@@ -32,6 +32,7 @@ I know I haven't updated this for some time now but I just did some fixing and i
 2. Drift is triggered when you actually drift not when you press the brake.
 
 ## Update 8 - Updated on October 22 2021
+I got some ideas for the car controller when I was getting bored, so I added the features that I got.
 1. More lighting options
 2. Gears
 3. Speed Counter
