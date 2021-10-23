@@ -106,22 +106,6 @@ Use_Particle_Systems - Set this to true if you want to use the particle systems.
 
 Car_Smoke_From_Silencer - set the amount to the number of silencers the car has, the particle systems will be the output smoke.
 
-## UI Settings
-
-Use_TMP - Tick this if you would like to use TMP_Pro.
-
-Use_Default_UI - Tick this if you would like to use the default UI system.
-
-Show_Speed_In_KPH - Tick this if you want the speed counter to output the speed in KPH (Kilometers per Hour), if it is false then it will show speed in MPH (Miles per Hour).
-
-Speed_Text_UI - Attach the Speed counter to this (if you are using the Default UI)
-
-Speed_Text_TMPPro - Attach the Speed counter to this (if you are using the TMP Pro)
-
-Gear_Text - Attach the Gear counter to this (if you are using the Default UI)
-
-Gear_TMPro - Attach the Gear counter to this (if you are using the TMP Pro)
-
 ## Other Settings
 
 Center_of_Mass - The center of mass so the car doesn't flip or topple when it turns too hard (Set it to the mid-lower part of the car).
