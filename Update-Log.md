@@ -37,3 +37,10 @@ I got some ideas for the car controller when I was getting bored, so I added the
 2. Gears
 3. Speed Counter
 4. Debug Section
+
+## Update 9 - Updated on October 23 2021
+The gear system was extremely buggy as it would not go back to gear 0 so I fixed that.
+I also added a new script called "Speedometer_Controller", which controls the UI for the speedometer (It is not needed for it to be linked with the other scripts)
+The new script can be used to make a speedometer with a needle, the speed text, and the gear.
+I also removed around 100 lines from the car controller as they were put in the Speedometer script.
+No new features added.
