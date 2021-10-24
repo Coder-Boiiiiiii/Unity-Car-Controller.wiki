@@ -37,7 +37,7 @@ Max_Steer_Angle - Maximum Steer Angle for the car (A value between 25 and 35 is 
 
 BrakeForce - Counterforce that the brake should apply (Something like 500 to 1000 would be recommended)
 
-Gears_Speed - This is a list of the speeds for each gear (the first gear should have a speed of 0, or else it will act weird)
+Maximum_Speed - Set this to the maximum speed of the car.
 
 handBrakeFrictionMultiplier - Hand brake friction multiplier, the more it is, the harder it would be to drift ig (Not sure about this as I used a youtube video to do it, check the links in the References to see the video)
 
@@ -73,7 +73,7 @@ Sideways_Extremium_Value_When_Drifting - Set this to the sideways extremum value
 
 ## Light Setting(s)
 
-### Light Settings (Lights)
+### Lights Settings (With Light Objects)
 Enable_Headlights - Enable if you want headlights, disable if not.
 
 Enable_Brakelights - Enable if you want brake lights, disable if not. 
@@ -86,7 +86,7 @@ BrakeLights - attach the brake light game objects to this.
 
 ReverseLights - attach the reverse light game objects to this.
 
-### Light Settings (With Mesh Renderers)
+### Light Settings (With MeshRenderers)
 
 Enable_Headlights_MeshRenderers - Enable if you want headlights, disable if not.
 
