@@ -22,6 +22,18 @@ Arrow - Set this to the object that represents the arrow/needle (this will be th
 
 Gear_Text - Set this to the Text object that displays the gear the car is at.
 
+## Audio Settings
+
+Use_Audio_Settings - check this if you want to use the audio settings.
+
+Gear_Shift_Up - Attach the audiosource that will play the gear upshift sound.
+
+Gear_Shift_Down - Attach the audiosource that will play the gear downshift sound.
+
+## Script References
+
+car_controller_script - Attact the car controller script to this.
+
 ## Debug
 
 These are all read-only values.
