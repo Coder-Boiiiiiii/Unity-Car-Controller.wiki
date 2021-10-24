@@ -48,3 +48,10 @@ The new script can be used to make a speedometer with a needle, the speed text, 
 I also removed around 100 lines from the car controller as they were put in the Speedometer script.
 
 No new features were added.
+
+## Update 10 - Updated on October 24 2021
+The car now has a maximum speed.
+
+The speedometer_controller script also has a new Audio Settings tab, which plays the sounds for when the car gear shifts up or down.
+
+Not a lot of features, but the first one was essential so I released it.
