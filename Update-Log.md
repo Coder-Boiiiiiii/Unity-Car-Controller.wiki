@@ -55,3 +55,16 @@ The car now has a maximum speed.
 The speedometer_controller script also has a new Audio Settings tab, which plays the sounds for when the car gear shifts up or down.
 
 Not a lot of features, but the first one was essential so I released it.
+
+## Update 11 - Update on October 30 2021
+More audio options added:
+
+1. Radio
+
+2. Horn
+
+3. Drift Sound
+
+Now you can have as many wheels as you like (no fixed number of wheels needed)
+
+Slightly more customizable
