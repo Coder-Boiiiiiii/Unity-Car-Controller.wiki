@@ -68,3 +68,17 @@ More audio options added:
 Now you can have as many wheels as you like (no fixed number of wheels needed)
 
 Slightly more customizable
+
+## Update 12 - Update on February 19 2022
+
+* More light settings added.
+* Each variable is explained in the script.
+* Fixed a bug where all tire meshes were in one place.
+* Car States Added
+* Different Boost Meschanism
+* Boost particles added
+* Radio has a separate script
+* Scene setting(s) added
+* Debug Tab moved down
+* Methods made for Turning off/on headlighs/brakelights/reverse lights
+* New methods made that can be used by custom scripts
